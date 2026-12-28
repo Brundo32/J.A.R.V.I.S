@@ -48,7 +48,7 @@ JARVIS is designed to bring together voice interaction, AI-powered assistance, b
 
 ### Option 2: Run Locally
 1. Download or clone this repository.
-2. Open `index.html` in a supported browser.
+2. Open `JARVIS_v3.5.html` in a supported browser.
 3. Allow microphone permissions when prompted.
 
 For the best microphone compatibility, use the HTTPS version hosted through GitHub Pages.
