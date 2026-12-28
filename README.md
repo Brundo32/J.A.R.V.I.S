@@ -99,3 +99,4 @@ This project is currently provided for personal and educational use. A formal op
 ---
 
 *J.A.R.V.I.S. — Just A Rather Very Intelligent System.*
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5121ae84-3323-4113-9340-67a76f29f3f1" />
