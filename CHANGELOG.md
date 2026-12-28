@@ -3,7 +3,49 @@
 All notable changes to J.A.R.V.I.S. are documented here, from the original release to the latest version.
 
 ---
+# J.A.R.V.I.S. v3.6 — Major Feature Update
 
+## Improvements
+
+- Improved command understanding and handling of follow-up requests.
+- Improved existing API-free intelligence features.
+- Refined interface animations for smoother transitions.
+- Improved microphone recognition feedback and recovery.
+- Made performance improvements aimed at lower-powered Chromebooks.
+- Improved embedded browser loading feedback.
+- Added a fallback message for websites that cannot be displayed inside JARVIS.
+
+## New Features
+
+### Multiple Browser Tabs
+- Added support for multiple browser tabs.
+- Each tab maintains its own address and navigation history.
+- Added the ability to switch between open tabs.
+
+### Weather
+- Improved access to weather information and forecasts.
+- Made weather information easier to access.
+
+### Customizable Dashboard
+- Added a customizable dashboard for useful information and shortcuts.
+
+### Notification System
+- Added a notification center.
+- Added support for system messages, reminders, and task updates.
+
+## Compatibility and Notes
+
+- Preserved the default browser speech voice.
+- Preserved existing microphone and wake-word functionality.
+- Preserved existing memory, tasks, and commands.
+- No paid API key required for the included improvements.
+- Some websites still cannot load inside the embedded browser because they restrict iframe access.
+
+---
+
+**Version:** 3.6  
+**Release Date:** December 28, 2026  
+**Status:** Feature update
 ## [3.5] — Browser Voice Restoration
 
 ### Changed
